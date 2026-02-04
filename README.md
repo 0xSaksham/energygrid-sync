@@ -158,4 +158,3 @@ async function run() {
 
 run();
 ```
-# energygrid-sync
