@@ -75,7 +75,9 @@ Upon completion, the system generates a summary report:
 🚀 Starting EnergyGrid Data Aggregator...
 📋 Generated 500 devices. Processing in 50 batches.
 [Batch 1/50] ✅ Success: Fetched 10 devices.
-...
+[Batch 2/50] ✅ Success: Fetched 10 devices.
+...[Batch 50/50] ✅ Success: Fetched 10 devices.
+
 --- AGGREGATION COMPLETE ---
 ⏱️  Total Time: 56.42s
 📦 Total Records Fetched: 500/500
